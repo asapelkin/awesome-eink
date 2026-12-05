@@ -128,6 +128,7 @@ PocketBook readers:
 - [Ewritable](https://ewritable.com/) - reviews, comparison tables, buying guides.
 - [Mobileread](https://www.mobileread.com/) - forum on ereading, several referring to eink devices
 - [GoodEreader](https://goodereader.com/) - reviews
+- [E-Ink & Boox Offline TTS Reader Guide](https://github.com/fromych1/lector-app/blob/main/docs/EINK_BOOX_GUIDE.md) - practical guide to running local neural text-to-speech, zero-flicker paged reading, and Airplane Mode audiobooks on Onyx Boox and Android e-ink devices.
 - [Eink.link](https://eink.link/) - A curated list of e-ink devices, apps, and resources.
 
 **[⬆️ Back to the top ⬆️](#contents)**
