@@ -108,6 +108,7 @@ PocketBook readers:
 - [Modos](https://www.crowdsupply.com/modos-tech/modos-paper-monitor)
 
 ## Smartwatch
+- [Papier for Watchy](https://github.com/Norulab/watchy-papier) - Build a 24-hour e-paper face with bitmap serif numerals and a date line for Watchy v2.0 or v3. The v3 edition lets you set the time with the buttons.
 - [Pebble Core 2 Duo](https://ericmigi.com/blog/introducing-two-new-pebbleos-watches) - Open-Sourced PebbleOS Smartwatch
 
 ## DIY
