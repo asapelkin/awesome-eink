@@ -127,6 +127,7 @@ PocketBook readers:
 - [GitHub e-ink topic](https://github.com/topics/e-ink)
 - [Ewritable](https://ewritable.com/) - reviews, comparison tables, buying guides.
 - [Mobileread](https://www.mobileread.com/) - forum on ereading, several referring to eink devices
+- [Fireside Folio](https://firesidefolio.com) - free public-domain books, comics, classic magazines, write-on puzzle books and planners prepared for e-ink screens, sent to a Kindle, reMarkable, Kobo or PocketBook or downloaded as EPUB/PDF.
 - [GoodEreader](https://goodereader.com/) - reviews
 - [Eink.link](https://eink.link/) - A curated list of e-ink devices, apps, and resources.
 
