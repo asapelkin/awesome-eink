@@ -129,5 +129,6 @@ PocketBook readers:
 - [Mobileread](https://www.mobileread.com/) - forum on ereading, several referring to eink devices
 - [GoodEreader](https://goodereader.com/) - reviews
 - [Eink.link](https://eink.link/) - A curated list of e-ink devices, apps, and resources.
+- [Xiaobiga (小鼻嘎)](https://xiaobiga.ink/) - Chinese-language catalog and comparison site for compact E Ink readers, with firmware information and browser-based EPUB, PDF, and image tools.
 
 **[⬆️ Back to the top ⬆️](#contents)**
