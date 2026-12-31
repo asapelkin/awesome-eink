@@ -27,6 +27,7 @@
 ## Readers
 - [Amazon Kindle](https://www.amazon.com/b/?node=6669702011) - the family of e-ink devices whose name has become a household name.
 - [Pocketbook](https://www.pocketbook-int.com/en/) - conservative and reliable devices.
+  - [PocketFlow for PocketBook](https://ealol2142.github.io/PocketFlow/) - send books from a phone by scanning a QR code on the reader, or browse its folders over WebDAV on a trusted Wi-Fi network.
 - [Onyx Boox](https://onyxboox.com/) - producer with sometimes unconventional but solid views on e-ink future.
 - [Comparison of e-readers](https://en.wikipedia.org/wiki/Comparison_of_e-readers) - and there are many others.
 
